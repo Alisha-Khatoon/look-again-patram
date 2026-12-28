@@ -1,0 +1,130 @@
+{
+ "2 Patram Markdown, text|B022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "3 Ours: year + look again|B022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "4 Markdown + year, text|B022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "3 Ours: year + look again|H022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "3 Ours: year + look again|B054": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "1 Tesseract, text|B055": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "3 Ours: year + look again|B055": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "2 Patram Markdown, text|B085": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "3 Ours: year + look again|B085": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "4 Markdown + year, text|B085": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "2 Patram Markdown, text|B088": {
+  "right": true,
+  "why": "9 meetings and 1st October, 2009 are both right. The automatic check read the benchmark answer as 91."
+ },
+ "4 Markdown + year, text|B088": {
+  "right": true,
+  "why": "9 meetings and 1st October, 2009 are both right. The automatic check read the benchmark answer as 91."
+ },
+ "3 Ours: year + look again|B031": {
+  "right": true,
+  "why": "11 of 13 is 84.615 percent, so 84.6 is correct rounding."
+ },
+ "1 Tesseract, text|B013": {
+  "right": true,
+  "why": "Close to 70% of the world average is what the page says, and it answers the question."
+ },
+ "3 Ours: year + look again|B042": {
+  "right": false,
+  "why": "Names two of the three directors and leaves out S. H. Khan."
+ },
+ "1 Tesseract, text|B010": {
+  "right": false,
+  "why": "Gives the pay but not the designation that was asked for."
+ },
+ "1 Tesseract, text|B033": {
+  "right": false,
+  "why": "Right amount, wrong component. The page says performance bonus, not perquisites."
+ },
+ "2 Patram Markdown, text|B010": {
+  "right": false,
+  "why": "Gives the pay but not the designation that was asked for."
+ },
+ "4 Markdown + year, text|B010": {
+  "right": false,
+  "why": "Gives the pay but not the designation that was asked for."
+ },
+ "5 Text, one page at a time|B022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "5 Text, one page at a time|H022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "5 Text, one page at a time|B054": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "5 Text, one page at a time|B055": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "5 Text, one page at a time|B085": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "6 Ours + code does the sums|B022": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "6 Ours + code does the sums|B055": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "6 Ours + code does the sums|B085": {
+  "right": true,
+  "why": "Gives both numbers asked for. The automatic check read the two numbers in the benchmark answer as one."
+ },
+ "5 Text, one page at a time|B088": {
+  "right": true,
+  "why": "9 meetings and 1st October, 2009 are both right. The automatic check read the benchmark answer as 91."
+ },
+ "5 Text, one page at a time|B033": {
+  "right": false,
+  "why": "Gives the amount but not the components that were asked for."
+ },
+ "6 Ours + code does the sums|B033": {
+  "right": false,
+  "why": "Gives the amount but not the components that were asked for."
+ },
+ "6 Ours + code does the sums|B042": {
+  "right": false,
+  "why": "Names two of the three directors and leaves out S. H. Khan."
+ },
+ "6 Ours + code does the sums|B014": {
+  "right": false,
+  "why": "Right values, but wrongly says 141 is 59.5% of 1190."
+ }
+}

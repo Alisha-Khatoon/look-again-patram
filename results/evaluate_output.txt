@@ -1,0 +1,64 @@
+system                          questions          n  page 1st   top 3   right    95% range   wrong  not found  cited ok
+1 Tesseract, text               benchmark         82       79%     95%     35%       26-46%     39%        26%       52%
+1 Tesseract, text               hindi             15       80%    100%     40%       13-67%     33%        27%       60%
+1 Tesseract, text               not_in_reports    15         -       -     93%      80-100%      7%        93%         -
+2 Patram Markdown, text         benchmark         82       76%     96%     45%       34-56%     38%        17%       40%
+2 Patram Markdown, text         hindi             15       80%     93%     60%       33-87%     13%        27%       47%
+2 Patram Markdown, text         not_in_reports    15         -       -     80%      60-100%     20%        80%         -
+3 Ours: year + look again       benchmark         82       83%     98%     63%       54-73%     34%         2%       88%
+3 Ours: year + look again       hindi             15       87%    100%     80%      60-100%     20%         0%       93%
+3 Ours: year + look again       not_in_reports    15         -       -    100%     100-100%      0%       100%         -
+4 Markdown + year, text         benchmark         82       83%     98%     46%       35-57%     34%        20%       38%
+4 Markdown + year, text         hindi             15       87%    100%     67%       40-87%     13%        20%       40%
+4 Markdown + year, text         not_in_reports    15         -       -     80%      60-100%     20%        80%         -
+5 Text, one page at a time      benchmark         82       83%     98%     54%       43-65%     35%        11%       82%
+5 Text, one page at a time      hindi             15       87%    100%     87%      67-100%     13%         0%       93%
+5 Text, one page at a time      not_in_reports    15         -       -     93%      80-100%      7%        93%         -
+6 Ours + code does the sums     benchmark         82       83%     98%     60%       49-71%     37%         4%       84%
+6 Ours + code does the sums     hindi             15       87%    100%     80%      60-100%     20%         0%       93%
+6 Ours + code does the sums     not_in_reports    15         -       -     80%      60-100%     20%        80%         -
+
+right: automatic check, with 32 marks changed on review, each with a reason in manual.json. wrong: gave a wrong answer instead of saying NOT FOUND.
+
+By type of evidence (benchmark questions, right answers)
+  1 Tesseract, text               table    15/43
+  1 Tesseract, text               text      5/5
+  1 Tesseract, text               chart     9/34
+  2 Patram Markdown, text         table    18/43
+  2 Patram Markdown, text         text      4/5
+  2 Patram Markdown, text         chart    15/34
+  3 Ours: year + look again       table    28/43
+  3 Ours: year + look again       text      5/5
+  3 Ours: year + look again       chart    19/34
+  4 Markdown + year, text         table    18/43
+  4 Markdown + year, text         text      5/5
+  4 Markdown + year, text         chart    15/34
+  5 Text, one page at a time      table    23/43
+  5 Text, one page at a time      text      4/5
+  5 Text, one page at a time      chart    17/34
+  6 Ours + code does the sums     table    25/43
+  6 Ours + code does the sums     text      4/5
+  6 Ours + code does the sums     chart    20/34
+
+Top page from the wrong year's report (questions that name a year)
+  1 Tesseract, text               9/67
+  2 Patram Markdown, text         13/67
+  3 Ours: year + look again       3/67
+  4 Markdown + year, text         3/67
+  5 Text, one page at a time      3/67
+  6 Ours + code does the sums     3/67
+
+Reading cost (4-bit, one T4 for each page)
+  tesseract  47 pages     3.4 s       0 tokens a page
+  card       47 pages    12.0 s      74 tokens a page
+  markdown   47 pages   102.1 s     951 tokens a page
+
+Same benchmark questions, ours against each system (exact sign test)
+  1 Tesseract, text               only ours right 23, only the other right 0, p = 0.0000
+  2 Patram Markdown, text         only ours right 18, only the other right 3, p = 0.0015
+  4 Markdown + year, text         only ours right 17, only the other right 3, p = 0.0026
+  5 Text, one page at a time      only ours right 13, only the other right 5, p = 0.0963
+  6 Ours + code does the sums     only ours right 11, only the other right 8, p = 0.6476
+
+Ours: 30 wrong, 20 of them on the correct page
+Automatic check alone, benchmark: 1 Tesseract, text 35%, 2 Patram Markdown, text 43%, 3 Ours: year + look again 59%, 4 Markdown + year, text 44%, 5 Text, one page at a time 49%, 6 Ours + code does the sums 60%

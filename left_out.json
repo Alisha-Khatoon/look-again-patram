@@ -1,0 +1,137 @@
+[
+ [
+  19,
+  "repeats another question",
+  "Which country has the highest per capita adult cigarette consumption based on the provided data?"
+ ],
+ [
+  23,
+  "needs more than one page",
+  "How many options were granted to the person holding the designation Vice President, Finance (ITD), and what is their net remuneration?"
+ ],
+ [
+  24,
+  "needs more than one page",
+  "What is the professional background of the Executive Vice President, Corporate EHS, and how does it compare with their experience years?"
+ ],
+ [
+  25,
+  "needs more than one page",
+  "Compare the total remuneration of R. Parasuram and A. K. Rajput, both being Vice Presidents in ITD and Corporate Affairs."
+ ],
+ [
+  26,
+  "needs more than one page",
+  "How does India's per capita adult cigarette consumption compare to the world average according to recent data from 'World Cigarettes'?"
+ ],
+ [
+  27,
+  "repeats another question",
+  "What is the per capita adult tobacco consumption in India compared to the world average?"
+ ],
+ [
+  28,
+  "repeats another question",
+  "How does the per capita adult cigarette consumption in India compare to the world average?"
+ ],
+ [
+  35,
+  "benchmark gives two different answers to the same question",
+  "What is the total number of shares held by the top ten shareholders as of 31st March 2007?"
+ ],
+ [
+  37,
+  "benchmark answer is cut off",
+  "What was the total dividend paid by ITC in the financial year 2005-06, considering the expanded share capital due to the issue of bonus shares in the ratio of 1:2?"
+ ],
+ [
+  44,
+  "needs more than one page",
+  "How many Compensation Committee meetings were held during the financial year ended 31st March, 2007, and what was the attendance rate for B. Sen?"
+ ],
+ [
+  45,
+  "benchmark gives two different answers to the same question",
+  "What is the total number of shares held by the top ten shareholders as of 31st March 2007?"
+ ],
+ [
+  52,
+  "repeats another question",
+  "What is the total amount of unclaimed dividend for the financial year 2005-06 for ITC Limited?"
+ ],
+ [
+  67,
+  "repeats another question",
+  "Which category holds the highest percentage in the shareholding pattern as of 31st March, 2007?"
+ ],
+ [
+  71,
+  "needs more than one page",
+  "What facilities and awards have been granted to the Company's units in Kolkata for maintaining environment and safety standards?"
+ ],
+ [
+  72,
+  "needs more than one page",
+  "What was the percentage of directors present in the Board meeting held on 31st January, 2007, given that the Board Strength was the number of share - related complaints the Company received during the financial year ended 31st March, 2007 and 11 directors were present?"
+ ],
+ [
+  73,
+  "repeats another question",
+  "What is the percentage of shares held in physical form as on 31st March, 2007?"
+ ],
+ [
+  78,
+  "repeats another question",
+  "What was the percentage increase in Sales (Rs Crs) from the year 2002-03 to 2006-07 for the FMCG segment?"
+ ],
+ [
+  79,
+  "repeats another question",
+  "In which year did the FMCG segment achieve the highest PBIT/Sales percentage?"
+ ],
+ [
+  80,
+  "needs more than one page",
+  "Does the Company ensure stakeholder aspirations are met through its governance policies, and what mechanism supports this commitment?"
+ ],
+ [
+  90,
+  "repeats another question",
+  "What is the total number of shares held by shareholders in the 100001 and above slab as of 31st March, 2010?"
+ ],
+ [
+  92,
+  "repeats another question",
+  "What was the highest volume of shares traded on the National Stock Exchange (NSE) for ITC in the year 2009, and in which month did this occur?"
+ ],
+ [
+  103,
+  "needs more than one page",
+  "What was the highest volume of shares traded on the National Stock Exchange (NSE) in the year when the facility for payment of dividend through Electronic Clearing Service (ECS) was extended to shareholders at 77 locations, and in which month did it occur?"
+ ],
+ [
+  104,
+  "needs more than one page",
+  "What is the role of Non-Executive Directors in the Company's governance structure and how does the Audit Committee reflect this role?"
+ ],
+ [
+  105,
+  "needs more than one page",
+  "How does the Company's definition of the 'triple bottom line' align with the responsibilities of its Board of Directors?"
+ ],
+ [
+  106,
+  "repeats another question",
+  "What is the percentage of shares held in dematerialised form through NSDL as of 31st March 2010?"
+ ],
+ [
+  107,
+  "repeats another question",
+  "What is the total percentage of shares held by Foreign Companies and Foreign Institutional Investors as of 31st March 2010?"
+ ],
+ [
+  108,
+  "repeats another question",
+  "What is the difference in percentage between shares held in physical form and shares held in dematerialised form through CDSL as of 31st March 2010?"
+ ]
+]

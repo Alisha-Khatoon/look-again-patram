@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "B001",
+  "set": "benchmark",
+  "source_id": "861b548d-f013-46a3-a6bb-00f11e884b80",
+  "question": "What is the difference in Profit Before Taxation and Exceptional Items between 2005 and 2004 for ITC Limited?",
+  "answer": "354.01",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/1"
+ },
+ {
+  "id": "B002",
+  "set": "benchmark",
+  "source_id": "86208414-fc5a-40a9-9357-74e9b5b9ff9f",
+  "question": "What is the difference in the number of options granted between K. N. Grant and S. R. Tulasi during the financial year?",
+  "answer": "6278",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/5"
+ },
+ {
+  "id": "B003",
+  "set": "benchmark",
+  "source_id": "8620dc75-f9df-4f1e-a74f-2fa8b85d43ea",
+  "question": "What is the difference between the reported earnings per share (Basic) and the adjusted earnings per share (Basic) for the financial year 2004-05?",
+  "answer": "0.36",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/6"
+ },
+ {
+  "id": "B004",
+  "set": "benchmark",
+  "source_id": "8623efb5-2bfc-4b66-8527-cf282efab350",
+  "question": "What is the difference between the Gross Remuneration and Net Remuneration for Bandopadhyay S. in the table?",
+  "answer": "1138379",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/9"
+ },
+ {
+  "id": "B005",
+  "set": "benchmark",
+  "source_id": "a494a9e7-0eb8-4048-94e0-bd173b2de0c1",
+  "question": "What was the total surplus available for appropriation by ITC Limited in the year ended 31st March 2005?",
+  "answer": "2594.38 crores",
+  "form": "String",
+  "type": "table",
+  "page": "itc2005/1"
+ },
+ {
+  "id": "B006",
+  "set": "benchmark",
+  "source_id": "a49ee52f-ce80-419a-9216-983f8c747631",
+  "question": "What was the total number of options granted to Y. C. Deveshwar, the Chairman & Wholetime Director, during the financial year as per the report?",
+  "answer": "40,888",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/4"
+ },
+ {
+  "id": "B007",
+  "set": "benchmark",
+  "source_id": "a4ab8d78-b8e0-4d96-b5a6-32d176bd25b9",
+  "question": "What was the total number of options lapsed as of 31st March 2005?",
+  "answer": "1,74,459",
+  "form": "Numeric",
+  "type": "text",
+  "page": "itc2005/4"
+ },
+ {
+  "id": "B008",
+  "set": "benchmark",
+  "source_id": "a4ac7d9d-0a5c-4223-8058-0a8aae86f3e6",
+  "question": "Which employee received the highest number of options granted during the financial year, and what is their designation?",
+  "answer": "K. N. Grant, Divisional Chief Executive, ITD",
+  "form": "String",
+  "type": "table",
+  "page": "itc2005/5"
+ },
+ {
+  "id": "B009",
+  "set": "benchmark",
+  "source_id": "a4bd2767-b727-432f-b00b-0fd6ce1265a3",
+  "question": "Which employee has the highest net remuneration, and what is their designation?",
+  "answer": "Rehman S.S.H., Executive Director",
+  "form": "String",
+  "type": "table",
+  "page": "itc2005/8"
+ },
+ {
+  "id": "B010",
+  "set": "benchmark",
+  "source_id": "a4c13693-8926-4f57-9ccd-285f623ea059",
+  "question": "What is the gross remuneration of Bandopadhyay S., and what is their designation?",
+  "answer": "25,47,955 Rs., Head of Corp. Treasury",
+  "form": "Free-form",
+  "type": "table",
+  "page": "itc2005/9"
+ },
+ {
+  "id": "B011",
+  "set": "benchmark",
+  "source_id": "a4c61e28-92c9-4f15-b39a-22f78fdbc90e",
+  "question": "What was the average rate per metric ton of coal used by the company for the year ended 31st March 2005?",
+  "answer": "Rs. 1697",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/10"
+ },
+ {
+  "id": "B012",
+  "set": "benchmark",
+  "source_id": "a4cf2103-7903-4f14-a9c9-3b10adb8979d",
+  "question": "What was the total quantity of coal used by the company for the year ended 31st March 2005?",
+  "answer": "321066 M.T.",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/10"
+ },
+ {
+  "id": "B013",
+  "set": "benchmark",
+  "source_id": "aacfe04f-feda-4dc5-89f9-bcc907fe8c88",
+  "question": "What is the per capita adult tobacco consumption in India compared to the world average?",
+  "answer": "0.73 Kgs.",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B014",
+  "set": "benchmark",
+  "source_id": "aad3c8b9-477c-4545-a653-30d0aa95d2db",
+  "question": "How does the per capita adult cigarette consumption in India compare to the world average?",
+  "answer": "141 Sticks",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B015",
+  "set": "benchmark",
+  "source_id": "aad426b6-3826-4bd2-987f-dd03ee5b0404",
+  "question": "Which country has the highest per capita adult cigarette consumption?",
+  "answer": "China",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B016",
+  "set": "benchmark",
+  "source_id": "aad7c728-d0e6-488c-9ece-14729ddf8c21",
+  "question": "What is the difference in per capita adult tobacco consumption between Pakistan and Nepal?",
+  "answer": "0.01 Kgs.",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B017",
+  "set": "benchmark",
+  "source_id": "aad9d2cd-4fb5-4fe1-ba95-cc23d81d2af4",
+  "question": "Is the per capita adult cigarette consumption in India higher than in Nepal?",
+  "answer": "No",
+  "form": "Yes/No",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B018",
+  "set": "benchmark",
+  "source_id": "aca6ef95-f3eb-46f3-91f3-7680ca9b5f14",
+  "question": "What is the per capita adult tobacco consumption in Pakistan?",
+  "answer": "0.76 Kgs.",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B020",
+  "set": "benchmark",
+  "source_id": "acabd4a0-f5ac-418e-b86e-62a758587940",
+  "question": "What is the difference in per capita adult tobacco consumption between India and the World Average?",
+  "answer": "0.33 Kgs.",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B021",
+  "set": "benchmark",
+  "source_id": "acac00dc-024e-4609-8486-4d26cfd09276",
+  "question": "Of the countries listed, which one has the lowest per capita adult cigarette consumption?",
+  "answer": "India",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B022",
+  "set": "benchmark",
+  "source_id": "acb342d4-1cab-44bd-99f9-a2b6c0bb25f9",
+  "question": "What are the per capita adult cigarette consumption values for the USA and Nepal?",
+  "answer": "1662,488",
+  "form": "List",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B029",
+  "set": "benchmark",
+  "source_id": "ce3db84b-d89a-43df-aab8-3a212e4df8d4",
+  "question": "What is the difference in per capita adult cigarette consumption between China and India?",
+  "answer": "1612 Sticks",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "B030",
+  "set": "benchmark",
+  "source_id": "8380be45-6c43-4e07-89b4-06666cb37a76",
+  "question": "What is the total number of directorships held by all Executive Directors of ITC Limited as of 31st March 2007?",
+  "answer": "19",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/2"
+ },
+ {
+  "id": "B031",
+  "set": "benchmark",
+  "source_id": "83834c70-70a3-49c6-bec6-9e254ba1addc",
+  "question": "What was the percentage of directors present in the Board meeting held on 31st January, 2007, given that the Board Strength was 13 and 11 directors were present?",
+  "answer": "84.62",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/3"
+ },
+ {
+  "id": "B032",
+  "set": "benchmark",
+  "source_id": "8384b6e0-a7a4-473c-8962-18835013910c",
+  "question": "For the financial year ended 31st March 2007, how many meetings of the Audit Committee were attended by Director P. B. Ramanujam?",
+  "answer": "9",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/5"
+ },
+ {
+  "id": "B033",
+  "set": "benchmark",
+  "source_id": "8384fb74-b226-437f-a835-aa3732ae5202",
+  "question": "What is the total remuneration received by J. P. Daly for the financial year ended 31st March, 2007, and what components make up this total?",
+  "answer": "Total: 4.00, Components: Performance Bonus / Commission: 4.00, Sitting Fees: - @",
+  "form": "String",
+  "type": "table",
+  "page": "itc2007/6"
+ },
+ {
+  "id": "B034",
+  "set": "benchmark",
+  "source_id": "83883b07-4cd7-405e-8da7-4333cd418d00",
+  "question": "What is the percentage of complaints related to the non-receipt of Share Certificates out of the total number of shareholder complaints received by the Company during the financial year ended 31st March, 2007?",
+  "answer": "38",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/7"
+ },
+ {
+  "id": "B036",
+  "set": "benchmark",
+  "source_id": "838c0518-3adb-41f5-860b-cff0360b45dc",
+  "question": "What is the difference in the highest volume of shares traded on the National Stock Exchange (NSE) between June 2006 and March 2007?",
+  "answer": "64,439",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/9"
+ },
+ {
+  "id": "B038",
+  "set": "benchmark",
+  "source_id": "838e0b04-ec52-4ef1-b374-263e84cf7446",
+  "question": "What was the total value of valid votes received during the Postal Ballot for the Special Resolution regarding the Employee Stock Option Scheme in 2007?",
+  "answer": "2,65,96,83,104",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "B039",
+  "set": "benchmark",
+  "source_id": "8390465e-fdd6-4d41-95e2-c968c24950c8",
+  "question": "What is the total unclaimed dividend amount for the financial year 2005-06 for ITC Limited?",
+  "answer": "7,38,87,332.00",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/12"
+ },
+ {
+  "id": "B040",
+  "set": "benchmark",
+  "source_id": "8391db05-a4f5-4527-bd0c-cc0c3aa7c013",
+  "question": "What is the percentage change in the excise duty collected from cigarettes in India from 2001/02 to 2005/06?",
+  "answer": "36%",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/17"
+ },
+ {
+  "id": "B041",
+  "set": "benchmark",
+  "source_id": "99aef401-d7da-4337-93ae-8fd65e58e3a2",
+  "question": "How many directors attended all five board meetings during the financial year?",
+  "answer": "10",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/4"
+ },
+ {
+  "id": "B042",
+  "set": "benchmark",
+  "source_id": "99b0c545-dbc0-4cac-9b19-c9cbb091e476",
+  "question": "Which directors did not attend the last Annual General Meeting (AGM) during the financial year?",
+  "answer": "C. R. Green,S. H. Khan,T. S. Vijayan",
+  "form": "List",
+  "type": "table",
+  "page": "itc2007/4"
+ },
+ {
+  "id": "B043",
+  "set": "benchmark",
+  "source_id": "99b641f6-92fb-4db7-a159-71dcd47c4f5d",
+  "question": "What is the total remuneration received by Y. C. Deveshwar for the financial year ended 31st March, 2007?",
+  "answer": "436.51",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/6"
+ },
+ {
+  "id": "B046",
+  "set": "benchmark",
+  "source_id": "99b87f5c-0aa1-4e6f-9b04-eaa423f33d55",
+  "question": "What percentage of total shares is held by Foreign Companies as of 31st March 2007?",
+  "answer": "32.17",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B047",
+  "set": "benchmark",
+  "source_id": "99b88a0c-cd90-45b8-a441-82f9ec4ec8a7",
+  "question": "What is the percentage of the issued and subscribed Share Capital represented by the outstanding Global Depository Receipts (GDRs) of the Company as of 31st March 2007?",
+  "answer": "1.48%",
+  "form": "Numeric",
+  "type": "text",
+  "page": "itc2007/9"
+ },
+ {
+  "id": "B048",
+  "set": "benchmark",
+  "source_id": "99b986a9-39f3-49b8-b2b9-2481707bf484",
+  "question": "What was the total number of valid postal ballots received for the special resolution regarding the Employee Stock Option Scheme in 2007?",
+  "answer": "21,140",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "B049",
+  "set": "benchmark",
+  "source_id": "99ba5696-c8c0-4b09-98ca-efb539be2980",
+  "question": "What percentage of the total votes received for the special resolution regarding the Employee Stock Option Scheme in 2007 were against the resolution?",
+  "answer": "0.15",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "B050",
+  "set": "benchmark",
+  "source_id": "99c35a9f-dc95-4fb3-98d1-0a9e058f4574",
+  "question": "What was the total value of the invalid postal ballots received for the special resolution regarding the Employee Stock Option Scheme in 2007?",
+  "answer": "15,42,528",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "B051",
+  "set": "benchmark",
+  "source_id": "99c3605e-8237-4bac-a74d-369141f1d0bc",
+  "question": "What was the date of the 95th Annual General Meeting of the company?",
+  "answer": "21/07/2006",
+  "form": "String",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "B053",
+  "set": "benchmark",
+  "source_id": "99c3a426-994b-4b58-9e1e-49ab22dbbf70",
+  "question": "For the financial year 2003-04, what is the percentage of unclaimed dividend for ITC Limited, and on what date is it due for transfer to the IEPF?",
+  "answer": "0.68,4th September, 2011",
+  "form": "List",
+  "type": "table",
+  "page": "itc2007/12"
+ },
+ {
+  "id": "B054",
+  "set": "benchmark",
+  "source_id": "99c45de7-725f-483c-9008-6512e28c05b4",
+  "question": "What is the total amount of unclaimed dividend for the financial year 2000-01 for Erstwhile ITC Hotels Limited, and what is the percentage of unclaimed dividend?",
+  "answer": "3,04,552.00,1.01",
+  "form": "List",
+  "type": "table",
+  "page": "itc2007/12"
+ },
+ {
+  "id": "B055",
+  "set": "benchmark",
+  "source_id": "99c5dbd5-1275-4f4d-82ab-577a556e092e",
+  "question": "For ITC Limited, what is the total dividend declared for the financial year 2002-03, and what is the amount of unclaimed dividend as of 31/03/2007?",
+  "answer": "3,71,26,78,290.00,2,38,48,718.00",
+  "form": "List",
+  "type": "table",
+  "page": "itc2007/12"
+ },
+ {
+  "id": "B056",
+  "set": "benchmark",
+  "source_id": "99c8a4cf-ae65-4aca-9202-36189b179106",
+  "question": "What is the total dividend declared for the financial year 1999-00 for ITC Limited, and on what date is the unclaimed dividend due for transfer to the IEPF?",
+  "answer": "1,84,06,11,780.00,15th September, 2007",
+  "form": "List",
+  "type": "table",
+  "page": "itc2007/12"
+ },
+ {
+  "id": "B057",
+  "set": "benchmark",
+  "source_id": "99c9454a-9887-4d4c-9bdc-771f067df3b3",
+  "question": "What percentage of the ITC Group's foreign exchange earnings over the last ten years came from agri exports?",
+  "answer": "65%",
+  "form": "Numeric",
+  "type": "text",
+  "page": "itc2007/16"
+ },
+ {
+  "id": "B058",
+  "set": "benchmark",
+  "source_id": "99cb37c7-6e7f-4ad2-9efb-00b7a397b217",
+  "question": "What was the total foreign exchange earned by ITC, its subsidiaries, and the ITC Welcomgroup hotel chain during the financial year 2006/07, and what was the net foreign exchange after deducting expenditure in foreign currency?",
+  "answer": "2444 crores,1225 crores",
+  "form": "List",
+  "type": "text",
+  "page": "itc2007/16"
+ },
+ {
+  "id": "B059",
+  "set": "benchmark",
+  "source_id": "a9afa87a-d181-49bf-aa09-9a46f25a3c68",
+  "question": "What percentage of shares were held in physical form as of 31st March 2007?",
+  "answer": "63.21%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B060",
+  "set": "benchmark",
+  "source_id": "a9b03dc5-ad05-462a-b53c-29379ec39aef",
+  "question": "What is the total percentage of shares held by Foreign Companies and Foreign Institutional Investors as of 31st March 2007?",
+  "answer": "44.96%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B061",
+  "set": "benchmark",
+  "source_id": "a9b37260-65f4-4040-930e-650f11ca9b64",
+  "question": "Which category holds the highest percentage of shares as of 31st March 2007, and what is that percentage?",
+  "answer": "Banks, Financial Institutions, Insurance Companies and Mutual Funds,37.05%",
+  "form": "List",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B062",
+  "set": "benchmark",
+  "source_id": "a9b3d459-21c7-4ede-9141-a760619b98dd",
+  "question": "What is the percentage of shares held by the top shareholder, Tobacco Manufacturers (India) Limited, as of 31st March 2007?",
+  "answer": "26.39%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B063",
+  "set": "benchmark",
+  "source_id": "a9b5856d-ed2b-4f70-a294-3a6ea4602295",
+  "question": "What is the combined percentage of shares held in dematerialised form by NSDL and CDSL as of 31st March 2007?",
+  "answer": "36.79%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B064",
+  "set": "benchmark",
+  "source_id": "a9b70f43-af78-4e0a-a5ec-b874cd682d87",
+  "question": "What was the percentage increase in sales from the year 2002-03 to 2006-07 for the FMCG segment?",
+  "answer": "1463.30",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/19"
+ },
+ {
+  "id": "B065",
+  "set": "benchmark",
+  "source_id": "a9bc3952-a4f8-4318-ab67-f2a3584fdaf4",
+  "question": "In which year did the FMCG segment achieve the highest PBIT/Sales percentage?",
+  "answer": "2002-03",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2007/19"
+ },
+ {
+  "id": "B066",
+  "set": "benchmark",
+  "source_id": "ab790d33-6bdd-495e-a60e-b42f0c8314d4",
+  "question": "What is the percentage of shares held in dematerialised form through NSDL as of 31st March, 2007?",
+  "answer": "0.87%",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B068",
+  "set": "benchmark",
+  "source_id": "ab7c19d4-7cd4-45b5-8e64-b6565881f6ce",
+  "question": "What was the percentage change in PBIT/Sales from the year 2002-03 to the year 2006-07 for the company's sales?",
+  "answer": "-100",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/19"
+ },
+ {
+  "id": "B069",
+  "set": "benchmark",
+  "source_id": "ab7e5c3a-d578-4469-9227-4798bc9120f7",
+  "question": "In what year did the company's sales first exceed 1000 crores, and what was the exact amount in that year?",
+  "answer": "2005-06, 1013 crores",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2007/19"
+ },
+ {
+  "id": "B070",
+  "set": "benchmark",
+  "source_id": "ab80af29-88cf-44bf-98db-b4e9adef9e22",
+  "question": "Which year had the highest increase in sales in absolute terms between consecutive years, and what was the increase?",
+  "answer": "2006-07, 691 crores",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2007/19"
+ },
+ {
+  "id": "B074",
+  "set": "benchmark",
+  "source_id": "cdd8b9c1-34d8-4816-8969-889ea96228b7",
+  "question": "What is the percentage of shares held by Foreign Institutional Investors as on 31st March, 2007?",
+  "answer": "12.79",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B075",
+  "set": "benchmark",
+  "source_id": "cdd8bdf8-18a1-4b65-b90a-c638d3766841",
+  "question": "What is the total percentage of shares held by Banks, Financial Institutions, Insurance Companies, and Mutual Funds as on 31st March, 2007?",
+  "answer": "37.05",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B076",
+  "set": "benchmark",
+  "source_id": "cdd8c83c-26cb-4cad-8731-fc5d0d2a289b",
+  "question": "What is the percentage of shares held in dematerialised form through CDSL as on 31st March, 2007?",
+  "answer": "35.92",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B077",
+  "set": "benchmark",
+  "source_id": "cdd90038-704d-40b6-b83f-ff925d22f334",
+  "question": "What is the percentage of shares held by Public and Others as on 31st March, 2007?",
+  "answer": "15.85",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "B081",
+  "set": "benchmark",
+  "source_id": "808f5aa4-f5f4-49dc-9432-408035d153f2",
+  "question": "What is the total number of Directorships held by all Executive Directors of the ITC Board as of March 31, 2010?",
+  "answer": "10",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/2"
+ },
+ {
+  "id": "B082",
+  "set": "benchmark",
+  "source_id": "80918a27-e053-4b88-96ad-f396831ffc6f",
+  "question": "Among the directors listed in the report, how many directors attended all six board meetings during the financial year?",
+  "answer": "10",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/4"
+ },
+ {
+  "id": "B083",
+  "set": "benchmark",
+  "source_id": "80956577-db60-4c40-bcee-50f6ee35abe5",
+  "question": "For the financial year ended 31st March, 2010, what is the total number of Audit Committee meetings attended by S. B. Mathur, P. B. Ramanuiam, and B. Vijayaraghavan combined?",
+  "answer": "27",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/6"
+ },
+ {
+  "id": "B084",
+  "set": "benchmark",
+  "source_id": "80960f47-1457-4ff3-80df-34230fc0461d",
+  "question": "Did all members of the Compensation Committee attend all three meetings held during the financial year ended 31st March, 2010?",
+  "answer": "Yes",
+  "form": "Yes/No",
+  "type": "table",
+  "page": "itc2010/6"
+ },
+ {
+  "id": "B085",
+  "set": "benchmark",
+  "source_id": "809cb055-7a0c-4461-98b6-b66623dcf78e",
+  "question": "For the shareholding distribution as of 31st March 2010, what is the total number of shares held by shareholders in the slab 100001 and above, and what percentage does this represent of the total shares?",
+  "answer": "3,37,79,42,462,88.47",
+  "form": "List",
+  "type": "table",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B086",
+  "set": "benchmark",
+  "source_id": "80a3a33c-2d05-479b-b0b5-607f9743d954",
+  "question": "What was the highest volume of shares traded on the National Stock Exchange (NSE) in 2009, and in which month did it occur?",
+  "answer": "20,73,53 in JUNE",
+  "form": "String",
+  "type": "table",
+  "page": "itc2010/10"
+ },
+ {
+  "id": "B087",
+  "set": "benchmark",
+  "source_id": "80a3f0ba-6770-42e2-8581-274286e6f57f",
+  "question": "For the financial year 2006-07, what is the percentage of unclaimed dividend as on 31/03/2010 for ITC Limited?",
+  "answer": "0.66",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/12"
+ },
+ {
+  "id": "B088",
+  "set": "benchmark",
+  "source_id": "897ea88d-8896-46ef-8b54-7ed3c912134c",
+  "question": "How many Audit Committee meetings were held during the financial year ended 31st March, 2010, and on which date did the meeting with the lowest attendance occur?",
+  "answer": "9,1st October, 2009",
+  "form": "List",
+  "type": "table",
+  "page": "itc2010/6"
+ },
+ {
+  "id": "B089",
+  "set": "benchmark",
+  "source_id": "8982c865-0971-465b-addf-c8f6a339517a",
+  "question": "What is the International Securities Identification Number (ISIN) for the Shares of ITC Limited?",
+  "answer": "INE154A01025",
+  "form": "String",
+  "type": "text",
+  "page": "itc2010/7"
+ },
+ {
+  "id": "B091",
+  "set": "benchmark",
+  "source_id": "8993db74-f7f3-4c93-b1e4-1919ab151c78",
+  "question": "What is the total number of shares held by the top three shareholders as of 31st March 2010?",
+  "answer": "196,49,42,153",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/9"
+ },
+ {
+  "id": "B093",
+  "set": "benchmark",
+  "source_id": "899adbb2-2ffa-4605-9779-4d1c0574eacd",
+  "question": "What is the total unclaimed dividend amount for the financial year 2006-07 for ITC Limited?",
+  "answer": "7,64,10,164.00",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/12"
+ },
+ {
+  "id": "B094",
+  "set": "benchmark",
+  "source_id": "899afb93-0622-4cab-b415-bb0ff60fed52",
+  "question": "What is the percentage of unclaimed dividend for the financial year 2008-09 for ITC Limited, and what is the due date for its transfer to the IEPF?",
+  "answer": "0.67,29th August, 2016",
+  "form": "List",
+  "type": "table",
+  "page": "itc2010/12"
+ },
+ {
+  "id": "B095",
+  "set": "benchmark",
+  "source_id": "a9445cc5-b7fb-47f1-96d1-5fe629292b57",
+  "question": "What percentage of shares were held in dematerialised form through NSDL as of 31st March 2010?",
+  "answer": "64.44%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B096",
+  "set": "benchmark",
+  "source_id": "a9460c19-554b-4375-864d-9dcd40cc6749",
+  "question": "What is the total percentage of shares held by Foreign Companies and Foreign Institutional Investors as of 31st March 2010?",
+  "answer": "45.02%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B097",
+  "set": "benchmark",
+  "source_id": "a9476b94-2e1d-4f61-8938-3030c54e36a5",
+  "question": "What is the difference in percentage of shares held in physical form compared to those held in dematerialised form through CDSL as of 31st March 2010?",
+  "answer": "33.84%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B098",
+  "set": "benchmark",
+  "source_id": "a947e5d8-ec80-43e0-af2c-6668b584e0c2",
+  "question": "Which category holds the smallest percentage of shares as of 31st March 2010?",
+  "answer": "Central and State Governments",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B099",
+  "set": "benchmark",
+  "source_id": "ab13e686-fa77-4364-ab44-0c10366962f2",
+  "question": "What percentage of shares is held in dematerialized form under CDSL as of 31st March, 2010?",
+  "answer": "0.86%",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B100",
+  "set": "benchmark",
+  "source_id": "ab14360f-6054-4d5e-aa7e-86543e429eb8",
+  "question": "Which entity holds the largest percentage of shares as of 31st March, 2010?",
+  "answer": "Banks, Financial Institutions, Insurance Companies and Mutual Funds",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B101",
+  "set": "benchmark",
+  "source_id": "ab1589d4-06bc-4013-a387-8e004a189c54",
+  "question": "How does the shareholding percentage of Foreign Companies compare to that of Public and Others as of 31st March, 2010?",
+  "answer": "Foreign Companies hold a higher percentage at 31.62% compared to Public and Others at 11.69%.",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B102",
+  "set": "benchmark",
+  "source_id": "ab15ebc6-4b01-43f5-ac18-2e6afbee35c5",
+  "question": "What is the total percentage of shares held by NRIs and Foreign Nationals plus Bodies Corporate as of 31st March, 2010?",
+  "answer": "5.72%",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "B109",
+  "set": "benchmark",
+  "source_id": "cdb2d977-c4bd-499e-8c41-40c6d50a1703",
+  "question": "What is the total percentage of shares held by Banks, Financial Institutions, Insurance Companies, and Mutual Funds as of 31st March 2010?",
+  "answer": "37.14",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "H005",
+  "set": "hindi",
+  "source_id": "a494a9e7-0eb8-4048-94e0-bd173b2de0c1",
+  "question": "31 मार्च 2005 को समाप्त वर्ष में ITC Limited के पास appropriation के लिए कुल कितना surplus उपलब्ध था?",
+  "answer": "2594.38 crores",
+  "form": "String",
+  "type": "table",
+  "page": "itc2005/1"
+ },
+ {
+  "id": "H007",
+  "set": "hindi",
+  "source_id": "a4ab8d78-b8e0-4d96-b5a6-32d176bd25b9",
+  "question": "31 मार्च 2005 तक कुल कितने options lapse हुए थे?",
+  "answer": "1,74,459",
+  "form": "Numeric",
+  "type": "text",
+  "page": "itc2005/4"
+ },
+ {
+  "id": "H012",
+  "set": "hindi",
+  "source_id": "a4cf2103-7903-4f14-a9c9-3b10adb8979d",
+  "question": "31 मार्च 2005 को समाप्त वर्ष में कंपनी ने कुल कितना कोयला इस्तेमाल किया?",
+  "answer": "321066 M.T.",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2005/10"
+ },
+ {
+  "id": "H018",
+  "set": "hindi",
+  "source_id": "aca6ef95-f3eb-46f3-91f3-7680ca9b5f14",
+  "question": "पाकिस्तान में प्रति वयस्क तंबाकू की खपत कितनी है?",
+  "answer": "0.76 Kgs.",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "H022",
+  "set": "hindi",
+  "source_id": "acb342d4-1cab-44bd-99f9-a2b6c0bb25f9",
+  "question": "USA और नेपाल में प्रति वयस्क सिगरेट की खपत कितनी है?",
+  "answer": "1662,488",
+  "form": "List",
+  "type": "chart",
+  "page": "itc2005/3"
+ },
+ {
+  "id": "H043",
+  "set": "hindi",
+  "source_id": "99b641f6-92fb-4db7-a159-71dcd47c4f5d",
+  "question": "31 मार्च 2007 को समाप्त वित्तीय वर्ष में Y. C. Deveshwar को कुल कितना remuneration मिला?",
+  "answer": "436.51",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/6"
+ },
+ {
+  "id": "H046",
+  "set": "hindi",
+  "source_id": "99b87f5c-0aa1-4e6f-9b04-eaa423f33d55",
+  "question": "31 मार्च 2007 को कुल शेयरों का कितना प्रतिशत विदेशी कंपनियों (Foreign Companies) के पास था?",
+  "answer": "32.17",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "H048",
+  "set": "hindi",
+  "source_id": "99b986a9-39f3-49b8-b2b9-2481707bf484",
+  "question": "2007 में Employee Stock Option Scheme के special resolution के लिए कुल कितने वैध postal ballot मिले?",
+  "answer": "21,140",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "H051",
+  "set": "hindi",
+  "source_id": "99c3605e-8237-4bac-a74d-369141f1d0bc",
+  "question": "कंपनी की 95वीं Annual General Meeting किस तारीख को हुई थी?",
+  "answer": "21/07/2006",
+  "form": "String",
+  "type": "table",
+  "page": "itc2007/11"
+ },
+ {
+  "id": "H057",
+  "set": "hindi",
+  "source_id": "99c9454a-9887-4d4c-9bdc-771f067df3b3",
+  "question": "पिछले दस वर्षों में ITC Group की विदेशी मुद्रा आय का कितना प्रतिशत कृषि निर्यात से आया?",
+  "answer": "65%",
+  "form": "Numeric",
+  "type": "text",
+  "page": "itc2007/16"
+ },
+ {
+  "id": "H059",
+  "set": "hindi",
+  "source_id": "a9afa87a-d181-49bf-aa09-9a46f25a3c68",
+  "question": "31 मार्च 2007 को कितने प्रतिशत शेयर physical form में थे?",
+  "answer": "63.21%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2007/8"
+ },
+ {
+  "id": "H087",
+  "set": "hindi",
+  "source_id": "80a3f0ba-6770-42e2-8581-274286e6f57f",
+  "question": "वित्तीय वर्ष 2006-07 के लिए ITC Limited के unclaimed dividend का प्रतिशत 31/03/2010 को कितना था?",
+  "answer": "0.66",
+  "form": "Numeric",
+  "type": "table",
+  "page": "itc2010/12"
+ },
+ {
+  "id": "H089",
+  "set": "hindi",
+  "source_id": "8982c865-0971-465b-addf-c8f6a339517a",
+  "question": "ITC Limited के शेयरों का ISIN नंबर क्या है?",
+  "answer": "INE154A01025",
+  "form": "String",
+  "type": "text",
+  "page": "itc2010/7"
+ },
+ {
+  "id": "H095",
+  "set": "hindi",
+  "source_id": "a9445cc5-b7fb-47f1-96d1-5fe629292b57",
+  "question": "31 मार्च 2010 को NSDL के माध्यम से कितने प्रतिशत शेयर dematerialised form में थे?",
+  "answer": "64.44%",
+  "form": "Numeric",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "H102",
+  "set": "hindi",
+  "source_id": "ab15ebc6-4b01-43f5-ac18-2e6afbee35c5",
+  "question": "31 मार्च 2010 को NRIs, Foreign Nationals और Bodies Corporate के पास कुल मिलाकर कितने प्रतिशत शेयर थे?",
+  "answer": "5.72%",
+  "form": "String",
+  "type": "chart",
+  "page": "itc2010/8"
+ },
+ {
+  "id": "N001",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What percentage of ITC's shares were held in physical form as of 31st March 2009?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N002",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What percentage of ITC's shares were held in dematerialised form through NSDL as of 31st March 2012?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N003",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What was the total remuneration received by Y. C. Deveshwar for the financial year ended 31st March, 2012?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N004",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What is the total unclaimed dividend amount for the financial year 2012-13 for ITC Limited?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N005",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What percentage of Godfrey Phillips India Limited's shares were held by Foreign Companies as of 31st March 2007?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N006",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What was the average rate per metric ton of coal used by ITC for the year ended 31st March 2007?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N007",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "How many women were employed by ITC as of 31st March 2010?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N008",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What is the per capita adult cigarette consumption in Sri Lanka?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N009",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What was the highest volume of ITC shares traded on the National Stock Exchange in 2015?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N010",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What was the date of the 101st Annual General Meeting of the company?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N011",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "How many stock options had lapsed as of 31st March 2010?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N012",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What was the total number of valid postal ballots received by ITC in 2010 for the Employee Stock Option Scheme?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N013",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What were ITC's total carbon dioxide emissions, in tonnes, in 2009-10?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N014",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "What is the gross remuneration of the company's Chief Data Officer?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ },
+ {
+  "id": "N015",
+  "set": "not_in_reports",
+  "source_id": null,
+  "question": "How many Audit Committee meetings were held during the financial year ended 31st March, 2014?",
+  "answer": "NOT FOUND",
+  "form": "None",
+  "type": "none",
+  "page": null
+ }
+]
